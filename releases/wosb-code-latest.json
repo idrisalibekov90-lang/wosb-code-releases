@@ -1,16 +1,16 @@
 {
-  "version": "0.1.7",
-  "sha256": "aabf83e7b0b47e56434abf91856875a52f1de04d45eb388e587474fcc5907fe8",
-  "size": 107776321,
-  "magnet": "magnet:?xt=urn:btih:dc26132162bf332065556f40f55e25cbee45edac&dn=WOSB-Code-0.1.7-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/rkf/releases/download/v0.1.7/WOSB-Code-0.1.7-Setup.exe",
-  "direct_url": "https://github.com/idrisalibekov90-lang/rkf/releases/download/v0.1.7/WOSB-Code-0.1.7-Setup.exe",
+  "version": "0.1.9",
+  "sha256": "ec27d6905b5b0368dcad9dae7db2bc33955e902cb825e00620d332474e6a4bc5",
+  "size": 107777081,
+  "magnet": "magnet:?xt=urn:btih:d233a29781202cd4bb741d1e188e37841053dd7b&dn=WOSB-Code-0.1.9-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.9/WOSB-Code-0.1.9-Setup.exe",
+  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.9/WOSB-Code-0.1.9-Setup.exe",
   "direct_urls": [
-    "https://github.com/idrisalibekov90-lang/rkf/releases/download/v0.1.7/WOSB-Code-0.1.7-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.7-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.7.Setup.exe"
+    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.9/WOSB-Code-0.1.9-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.9-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.9.Setup.exe"
   ],
-  "notes": "Резервное зеркало обновлений через GitHub при сбоях DNS; установщик через GitHub Releases; HTTPS-цепочка direct_urls с зеркалом сайта",
-  "filename": "WOSB-Code-0.1.7-Setup.exe",
-  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.7.torrent",
-  "published_at": "2026-12-17T15:27:05Z"
+  "notes": "Публичная раздача: основной GitHub Releases (публичный wosb-code-releases) + зеркало сайта при сбое DNS; ready не затирается сетевой перепроверкой; direct_urls цепочка с /releases/ зеркалом манифеста",
+  "filename": "WOSB-Code-0.1.9-Setup.exe",
+  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.9.torrent",
+  "published_at": "2026-12-17T15:34:50Z"
 }
