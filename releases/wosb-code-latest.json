@@ -12,7 +12,7 @@
   "notes": "Исправлен перезапуск приложения после автообновления (очистка _MEIPASS и ожидание закрытия процессов)",
   "filename": "WOSB-Code-0.1.13-Setup.exe",
   "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.13.torrent",
-  "published_at": "2026-12-17T19:42:21Z",
+  "published_at": "2026-12-17T20:01:19Z",
   "cli_version": "1.0.5",
   "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/wosb_code-1.0.5-py3-none-any.whl",
   "cli_sha256": "763e5c1779f13ffb3e49b6a176dc6ab86ecb3411c2364be21888f785f3f584c1"
