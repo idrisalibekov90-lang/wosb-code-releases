@@ -1,5 +1,5 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "sha256": "b09194483fcb6d4f263621cae6b80ab59d19d4eb45ba07e2432bcd4e2477d69c",
   "size": 107783540,
   "magnet": "magnet:?xt=urn:btih:69528b4c5693ad4500d20fdf5f39956b003da51c&dn=WOSB-Code-0.1.11-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.11/WOSB-Code-0.1.11-Setup.exe",
@@ -9,11 +9,11 @@
     "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.11-Setup.exe",
     "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.11.Setup.exe"
   ],
-  "notes": "Desktop 0.1.12: updater checks & auto-updates WOSB CLI (wosb-code) from wosb-code-latest.json cli_version/cli_wheel_url/cli_sha256 (download whl + pip install --force-reinstall); Settings modal shows WOSB CLI status row + Install/Update CLI button (POST /api/updater/cli installs even if not installed); /download/wosb-code-cli 302 route; manifest cli fields 1.0.5 (whl on v0.1.12 release). Desktop exe asset: latest built binary remains 0.1.11 (NSIS not available in this env); whl asset on v0.1.12.",
+  "notes": "Desktop 0.1.13: fix updater restart bug — wosb_updater waits for WOSB Code.exe/wosb_backend.exe to fully exit (10s loop; taskkill /F /T only after 3s graceful) before NSIS Setup /S /D, then relaunches installed WOSB Code.exe with PyInstaller env cleaned (_MEIPASS/_MEIPASS2/_PYI_MEIPASS/PYTHONPATH/PYTHONHOME, os.startfile + Popen fallback cwd=install_dir) + 1.5s init pause; backend updater.py spawns wosb_updater_run.exe via _clean_child_env (no inherited _MEI collision); package 0.1.13; manifest cli_version/cli_wheel_url/cli_sha256 1.0.5 (whl on v0.1.13 release). NSIS absent in build env: installer exe not rebuilt this cycle, manifest direct_url keeps serving live v0.1.11 Setup asset (200/302 chain intact).",
   "filename": "WOSB-Code-0.1.11-Setup.exe",
   "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.11.torrent",
-  "published_at": "2026-12-17T18:53:38Z",
+  "published_at": "2026-12-17T19:31:20Z",
   "cli_version": "1.0.5",
-  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.12/wosb_code-1.0.5-py3-none-any.whl",
+  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/wosb_code-1.0.5-py3-none-any.whl",
   "cli_sha256": "763E5C1779F13FFB3E49B6A176DC6AB86ECB3411C2364BE21888F785F3F584C1"
 }
