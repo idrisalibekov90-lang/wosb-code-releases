@@ -1,19 +1,19 @@
 {
-  "version": "0.1.13",
-  "sha256": "e0abe55bad32dc19f81f9f3d90b9398181be9cdb5e0cce6f80caa45958c2694b",
-  "size": 137193021,
-  "magnet": "magnet:?xt=urn:btih:98084dc0db689b5aba233a9baee0ed9a0d2e7f05&dn=WOSB-Code-0.1.13-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/WOSB-Code-0.1.13-Setup.exe",
-  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/WOSB-Code-0.1.13-Setup.exe",
+  "version": "0.1.14",
+  "sha256": "72500428011a013532aca14642e98ff8b4f512ae0b3915306ffcfa9f2ff265a2",
+  "size": 137194669,
+  "magnet": "magnet:?xt=urn:btih:dd17e1945f74ce8be77e68f945e71b5c67d3574b&dn=WOSB-Code-0.1.14-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.14/WOSB-Code-0.1.14-Setup.exe",
+  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.14/WOSB-Code-0.1.14-Setup.exe",
   "direct_urls": [
-    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/WOSB-Code-0.1.13-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.13-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.13.Setup.exe"
+    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.14/WOSB-Code-0.1.14-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.14-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.14.Setup.exe"
   ],
-  "notes": "Исправлен перезапуск приложения после автообновления (очистка _MEIPASS и ожидание закрытия процессов)",
-  "filename": "WOSB-Code-0.1.13-Setup.exe",
-  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.13.torrent",
-  "published_at": "2026-12-17T20:01:19Z",
+  "notes": "Исправлена кнопка установки/обновления WOSB CLI и автоопределение установленного CLI",
+  "filename": "WOSB-Code-0.1.14-Setup.exe",
+  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.14.torrent",
+  "published_at": "2026-12-17T20:35:35Z",
   "cli_version": "1.0.5",
-  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.13/wosb_code-1.0.5-py3-none-any.whl",
+  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.14/wosb_code-1.0.5-py3-none-any.whl",
   "cli_sha256": "763e5c1779f13ffb3e49b6a176dc6ab86ecb3411c2364be21888f785f3f584c1"
 }
