@@ -1,19 +1,19 @@
 {
-  "version": "0.1.15",
-  "sha256": "47b8a94d58e6c5968defcafacb526eda818da38a158a59bccf246cfa41a03edf",
-  "size": 137197234,
-  "magnet": "magnet:?xt=urn:btih:2daa8e917e98639ce6896b76a7a83565078cdb04&dn=WOSB-Code-0.1.15-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.15/WOSB-Code-0.1.15-Setup.exe",
-  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.15/WOSB-Code-0.1.15-Setup.exe",
+  "version": "0.1.16",
+  "sha256": "fec0527f16111b5214694d81f40890f282f3ac0aad231361a99a755d96b9173e",
+  "size": 137197532,
+  "magnet": "magnet:?xt=urn:btih:7b9a38bb6d9d631c196ea406f385c0897a43b7a0&dn=WOSB-Code-0.1.16-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.16/WOSB-Code-0.1.16-Setup.exe",
+  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.16/WOSB-Code-0.1.16-Setup.exe",
   "direct_urls": [
-    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.15/WOSB-Code-0.1.15-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.15-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.15.Setup.exe"
+    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.16/WOSB-Code-0.1.16-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.16-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.16.Setup.exe"
   ],
-  "notes": "Удалена ошибка манифеста CLI и исправлен перезапуск после автообновления",
-  "filename": "WOSB-Code-0.1.15-Setup.exe",
-  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.15.torrent",
-  "published_at": "2026-12-17T20:45:32Z",
+  "notes": "Исправлена ошибка Windows 0x800700e8 при запуске визуального установщика обновлений (отвязывание stdin/stdout/stderr DEVNULL + CREATE_BREAKAWAY_FROM_JOB с откатом на PermissionError, пауза 0.2 c после copy2, снятие Zone.Identifier/MOTW с wosb_updater_run.exe и Setup.exe перед /S; кросс-миграция wosb_updater.exe для тихого 0x800700e8 при NSIS-запуске)",
+  "filename": "WOSB-Code-0.1.16-Setup.exe",
+  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.16.torrent",
+  "published_at": "2026-12-17T20:51:25Z",
   "cli_version": "1.0.5",
-  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.15/wosb_code-1.0.5-py3-none-any.whl",
+  "cli_wheel_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.16/wosb_code-1.0.5-py3-none-any.whl",
   "cli_sha256": "763e5c1779f13ffb3e49b6a176dc6ab86ecb3411c2364be21888f785f3f584c1"
 }
