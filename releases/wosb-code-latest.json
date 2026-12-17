@@ -1,16 +1,16 @@
 {
-  "version": "0.1.10",
-  "sha256": "cefd6a3972501c409840d4e52cb775ff7b86aa6c7fdb12d49510aad349681465",
-  "size": 107780661,
-  "magnet": "magnet:?xt=urn:btih:b82b120d5a083804a3fefc63bf208d5c29a165cf&dn=WOSB-Code-0.1.10-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.10/WOSB-Code-0.1.10-Setup.exe",
-  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.10/WOSB-Code-0.1.10-Setup.exe",
+  "version": "0.1.11",
+  "sha256": "b09194483fcb6d4f263621cae6b80ab59d19d4eb45ba07e2432bcd4e2477d69c",
+  "size": 107783540,
+  "magnet": "magnet:?xt=urn:btih:69528b4c5693ad4500d20fdf5f39956b003da51c&dn=WOSB-Code-0.1.11-Setup.exe&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.tiny-vps.com:6969/announce&ws=https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.11/WOSB-Code-0.1.11-Setup.exe",
+  "direct_url": "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.11/WOSB-Code-0.1.11-Setup.exe",
   "direct_urls": [
-    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.10/WOSB-Code-0.1.10-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.10-Setup.exe",
-    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.10.Setup.exe"
+    "https://github.com/idrisalibekov90-lang/wosb-code-releases/releases/download/v0.1.11/WOSB-Code-0.1.11-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB-Code-0.1.11-Setup.exe",
+    "https://ai.wosb-chat.us.ci/static/downloads/WOSB.Code.0.1.11.Setup.exe"
   ],
-  "notes": "Fix HTTP 500 on POST /api/updater/install (try/except route + install fallback direct NSIS /S /D=, install_error.log); manifest mirror = public wosb-code-releases repo (rkf private again)",
-  "filename": "WOSB-Code-0.1.10-Setup.exe",
-  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.10.torrent",
-  "published_at": "2026-12-17T15:57:39Z"
+  "notes": "Fix WinError 32 (.part->.exe replace _safe_replace 15x/0.4s + unique-name fallback), _download_lock (no double download), .p2p.part/.http.part split; public mirror wosb-code-releases, rkf private",
+  "filename": "WOSB-Code-0.1.11-Setup.exe",
+  "torrent_url": "https://ai.wosb-chat.us.ci/static/downloads/wosb-code-0.1.11.torrent",
+  "published_at": "2026-12-17T17:15:11Z"
 }
